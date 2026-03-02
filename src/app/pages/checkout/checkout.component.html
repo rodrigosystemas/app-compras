@@ -1,0 +1,18 @@
+<div class="container">
+  <h2>Finalizar Pedido</h2>
+
+  <div class="form-group">
+    <label>Forma de Pagamento:</label>
+    <select [(ngModel)]="formaPagamento">
+      <option value="Cartão de Crédito">Cartão de Crédito</option>
+      <option value="Boleto">Boleto</option>
+      <option value="PIX">PIX</option>
+    </select>
+  </div>
+
+  <p><strong>Total da Compra:</strong> R$ {{ carrinhoService.calcularTotalGeral().toFixed(2) }}</p>
+
+  <button (click)="finalizarCompra()" style="background-color: blue; color: white; padding: 10px;">
+    CONFIRMAR E PAGAR
+  </button>
+</div>

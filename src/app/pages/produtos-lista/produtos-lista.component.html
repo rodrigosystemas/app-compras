@@ -1,0 +1,12 @@
+<div class="container">
+  <h2>Nossos Produtos</h2>
+  <div class="grid">
+    <div *ngFor="let p of produtos" class="card">
+      <img [src]="p.imagem" width="100">
+      <h3>{{ p.nome }}</h3>
+      <p>{{ p.preco }}</p>
+      <button (click)="adicionarAoCarrinho(p)">Adicionar ao Carrinho</button>
+    </div>
+  </div>
+  <button routerLink="/carrinho">Ir para o Carrinho</button>
+</div>
